@@ -1,43 +1,65 @@
-# Hi, I'm Widya Ony 👋
 
-I'm an Information Technology student at **Politeknik Negeri Madiun, Indonesia**, with an interest in Web Development and Application Development.
+<h1 align="left">Hi 👋! I'm Widya Ony</h1>
 
-I'm currently learning and exploring web technologies while building projects through coursework and personal practice.
+<h3 align="left">Information Technology Student | Indonesia</h3>
 
-## About Me
+<p align="left">
+  Welcome to my GitHub profile! I'm an Information Technology student
+  interested in technology, programming, and software development.
+  I enjoy learning new things, exploring different technologies,
+  and building projects to improve my skills.
+</p>
+
+###
+
+<h2 align="left">👩‍💻 About Me</h2>
 
 - 🎓 Information Technology student at Politeknik Negeri Madiun
-- 💻 Interested in Web Development
-- 🌱 Currently improving my programming and web development skills
-- 🚀 Interested in learning new technologies and building useful applications
+- 💻 Interested in Web Development and Application Development
+- 🌱 Always learning and exploring new technologies
+- 🚀 Enjoy building projects and improving my programming skills
 
-## Tech Stack
+###
 
-**Web Development**
-- HTML, CSS, JavaScript
-- React, Vite
+<h2 align="left">🛠️ Technologies & Tools</h2>
 
-**Programming & Frameworks**
-- Python, Django, PHP
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="Django" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="Flutter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="Firebase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
+</div>
 
-**Database & Tools**
-- MySQL, Firebase
-- Git, GitHub, Visual Studio Code
+###
 
-**Other Technologies**
-- Flutter, Figma
+<h2 align="left">📊 GitHub Statistics</h2>
 
-## Featured Projects
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=widyaony&show_icons=true&theme=dracula&hide_border=false" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=widyaony&layout=compact&theme=dracula&hide_border=false" height="150" alt="Top Languages" />
+</div>
 
-- **Personal Portfolio Website** – A website to showcase my profile, skills, projects, and experiences.
-- **Smart Irrigation** – An IoT-based application for monitoring and managing an irrigation system.
-- **KosPredict MDN** – A college project involving machine learning for boarding house prediction.
-- **NusaGo** – A UI/UX design project created using Figma.
+###
 
-## Portfolio
+<h2 align="left">🌐 Find Me</h2>
 
-🌐 [widyaony.vercel.app](https://widyaony.vercel.app/)
+<p align="left">
+  <a href="https://widyaony.vercel.app/" target="_blank">Portfolio Website</a> |
+  <a href="https://github.com/widyaony" target="_blank">GitHub</a>
+</p>
 
-## Connect With Me
+###
 
-- GitHub: [@widyaony](https://github.com/widyaony)
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/widyaony/widyaony/snake-output/snake.svg" alt="Snake animation" />
+</div>
